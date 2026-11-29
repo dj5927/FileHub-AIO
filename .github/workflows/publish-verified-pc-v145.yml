@@ -21,7 +21,7 @@ jobs:
           echo '43ae2b38f54b5b614314cd6224b027c53e4b2c7efa14cfbb37ea9abb37167c22  handoff.zip' | sha256sum -c -
           python3 .github/release-handoffs/pc145_delta.py reconstruct base.zip handoff.zip FileHub-AIO-PC-1.3.145-win-x64.zip
           sha256sum FileHub-AIO-PC-1.3.145-win-x64.zip > SHA256SUMS
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: pc145-verified-package
           path: |
